@@ -1,0 +1,6 @@
+{
+  "name": "Torchline Motor Parts",
+  "description": "Precision OEM and performance motor parts engineered for American vehicles, with instant VIN-style year/make/model fitment matching and same-day US dispatch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
